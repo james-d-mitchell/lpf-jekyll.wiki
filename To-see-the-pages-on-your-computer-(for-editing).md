@@ -5,7 +5,7 @@
 
 2. Copy paste the following into the `iTerm` app:
 <pre>
-    cd Sites/lpf-jekyll
+    cd ~/Sites/lpf-jekyll
     jekyll serve --incremental
 </pre>
 
