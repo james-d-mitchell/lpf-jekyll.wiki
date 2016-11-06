@@ -5,7 +5,7 @@
 
 2. Copy paste the following into the `iTerm` app:
 <pre>
-    cd ~/Sites/lpf-jekyll; git add . ; git commit -a
+    cd ~/Sites/lpf-jekyll ; git add . ; git commit -a
 </pre>
 This will open a window in `TextMate`:
 <p align="center">
