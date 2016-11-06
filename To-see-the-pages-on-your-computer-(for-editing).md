@@ -1,4 +1,4 @@
-1. Open the 'iTerm` application ![iTerm2 icon](https://upload.wikimedia.org/wikipedia/en/d/d7/ITerm2-icon.png)
+1. Open the 'iTerm` application ![iTerm2 icon](https://upload.wikimedia.org/wikipedia/en/d/d7/ITerm2-icon.png =120x)
 2. Copy paste the following into the `iTerm` app:
 
 <pre>
