@@ -4,7 +4,7 @@ If I make changes to the pages, you can get them onto your computer by doing the
 
 1. Complete the steps at [How to checkpoint your changes](https://github.com/james-d-mitchell/lpf-jekyll/wiki/How-to-checkpoint-your-changes). If you didn't make any changes since you did this the last time, then you can skip this step.
 
-2. Complete the steps at [How to get my changes](https://github.com/james-d-mitchell/lpf-jekyll/wiki/How-to-get-my-changes)
+2. Complete the steps at [How to get my changes](https://github.com/james-d-mitchell/lpf-jekyll/wiki/How-to-get-my-changes).
 
 3. Open the `iTerm` application:
 <p align="center">
