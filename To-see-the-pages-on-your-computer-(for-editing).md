@@ -3,7 +3,8 @@
 
 <pre>
     cd Sites/lpf-jekyll
-    jekyll build --watch
     jekyll serve --incremental
 </pre>
-After these 2 steps the webpage should appear in Safari and it should auto update every time you change one of the files. 
+3. Open [this link ](http://127.0.0.1:4000)
+
+After these 3 steps the webpage should appear in Safari and it should auto update every time you change one of the files. 
